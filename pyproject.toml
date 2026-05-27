@@ -1,0 +1,12 @@
+[project]
+name = "sentineltrace"
+version = "0.1.0"
+description = "Lightweight Python toolkit for evidence collection during security incidents."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "psutil>=5.9.0"
+]
+
+[project.scripts]
+sentineltrace = "sentineltrace:main"
